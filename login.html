@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion - TP3</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-login">
+  <main class="carte-login">
+    <h1>Connexion</h1>
+
+    <form id="formulaire" novalidate>
+      <div class="champ">
+        <label for="username">Nom d'utilisateur</label>
+        <input type="text" id="username" name="username" autocomplete="username" placeholder="Ex : Salma Idrissi">
+      </div>
+
+      <div class="champ">
+        <label for="password">Mot de passe</label>
+        <input type="password" id="password" name="password" autocomplete="current-password">
+        <p id="erreur-password" class="erreur"></p>
+      </div>
+
+      <button type="submit" id="bouton">Se connecter</button>
+    </form>
+
+    <p id="message"></p>
+    <p class="indice">Mot de passe de test : javascript2026</p>
+  </main>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
