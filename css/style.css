@@ -1,0 +1,251 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f5f4;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* ==================== Page Connexion ==================== */
+.page-login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.carte-login {
+  background: #fff;
+  width: 100%;
+  max-width: 380px;
+  padding: 32px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.carte-login h1 {
+  color: #2f6e22;
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 1.7rem;
+}
+
+.champ {
+  margin-bottom: 16px;
+}
+
+.champ label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.champ input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.champ input:focus {
+  outline: 2px solid #2f6e22;
+  border-color: transparent;
+}
+
+#erreur-password {
+  min-height: 18px;
+  font-size: 0.8rem;
+  margin-top: 6px;
+}
+
+#bouton {
+  width: 100%;
+  padding: 11px;
+  background-color: #2f6e22;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+#bouton:hover:not(:disabled) {
+  background-color: #25581b;
+}
+
+#bouton:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+#message {
+  min-height: 20px;
+  font-size: 0.88rem;
+  margin-top: 12px;
+  color: #2f6e22;
+}
+
+.erreur {
+  color: #c62828 !important;
+}
+
+.indice {
+  margin-top: 14px;
+  font-size: 0.82rem;
+  color: #666;
+  font-style: italic;
+}
+
+/* ==================== Page To-Do ==================== */
+.entete {
+  background-color: #2f6e22;
+  color: #fff;
+  padding: 16px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.entete h1 {
+  font-size: 1.25rem;
+}
+
+.btn-deconnexion {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-deconnexion:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.carte-todo {
+  background: #fff;
+  max-width: 620px;
+  margin: 32px auto;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+#form-tache {
+  display: flex;
+  gap: 10px;
+}
+
+#nouvelle-tache {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+#form-tache button {
+  padding: 10px 18px;
+  background-color: #2f6e22;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#form-tache button:hover {
+  background-color: #25581b;
+}
+
+.filtres {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0 18px;
+}
+
+.filtre {
+  padding: 7px 14px;
+  border: 1px solid #d0d7d2;
+  background-color: #f3f5f4;
+  color: #333;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.filtre.actif {
+  background-color: #2f6e22;
+  border-color: #2f6e22;
+  color: #fff;
+  font-weight: 600;
+}
+
+#chargement {
+  color: #666;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+#liste {
+  list-style: none;
+}
+
+#liste li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 6px;
+  border-bottom: 1px solid #eee;
+}
+
+#liste li input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: #2f6e22;
+  cursor: pointer;
+}
+
+#liste li.terminee span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.pied-todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#compteur {
+  font-size: 0.88rem;
+  color: #666;
+}
+
+.btn-supprimer {
+  padding: 7px 12px;
+  background-color: #f8ecec;
+  color: #c62828;
+  border: 1px solid #e6b8b8;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-supprimer:hover {
+  background-color: #f2dada;
+}
